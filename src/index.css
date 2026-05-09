@@ -1,0 +1,44 @@
+.main_con{
+  
+}
+
+.entity{
+  width: 250px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 24px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid;
+  padding-top: 10px;
+}
+.dlt {
+  border: 1px solid red;
+  color: white;
+  background-color: red;
+  padding-left: 7px;
+  padding-right: 7px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.search_con {
+  margin-top: 15px;
+  
+  display: flex;
+  gap: 10px;
+}
+.search_box {
+  height: 20px;
+  width: 200px;
+  padding: 5px;
+  padding-left: 10px;
+  font-size: 18px;
+}
+.search_btn {
+  color: white;
+  background-color: blue;
+  font-weight: bold;
+  cursor: pointer;
+  width: 50px;
+}
